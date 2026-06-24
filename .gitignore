@@ -1,0 +1,10 @@
+# Local data dumps
+*.json
+*.csv
+*.xml
+
+# Python environment artifacts
+__pycache__/
+*.pyc
+.env
+.venv/
